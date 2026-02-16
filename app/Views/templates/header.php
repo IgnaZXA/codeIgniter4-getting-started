@@ -6,9 +6,7 @@
 </head>
 
 <body>
-
     <h1><?= esc($title) ?></h1>
-    <em>&copy; 2022</em>
 </body>
 
 </html>
